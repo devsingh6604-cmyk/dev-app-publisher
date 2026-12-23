@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DEV APP PUBLISHER</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial;background:#0b1020;color:white}
+header{padding:22px;background:#151d35;text-align:center}
+h1{color:#65aaff}
+main{max-width:650px;margin:35px auto;padding:20px}
+.card{background:#18233e;padding:25px;border-radius:15px}
+input,textarea,select{width:100%;padding:13px;margin:9px 0 16px;border:0;border-radius:8px}
+button{background:#287cff;color:white;padding:14px;border:0;border-radius:8px;width:100%;font-size:16px}
+small{color:#b7c5df}
+</style>
+</head>
+<body>
+<header>
+<h1>DEV APP PUBLISHER</h1>
+<p>Submit Your App. Get It Published.</p>
+</header>
+<main>
+<div class="card">
+<h2>Publish Your App</h2>
+<p>Submit your application for review.</p>
+<form id="appForm">
+<label>App Name</label>
+<input required placeholder="Enter app name">
+<label>Developer Name</label>
+<input required placeholder="Your name">
+<label>App Category</label>
+<select required>
+<option value="">Select category</option>
+<option>Education</option>
+<option>Games</option>
+<option>Business</option>
+<option>Tools</option>
+<option>Other</option>
+</select>
+<label>App Type</label>
+<select required>
+<option value="">Select type</option>
+<option>Website App</option>
+<option>Android APK</option>
+</select>
+<label>App Link</label>
+<input type="url" required placeholder="https://example.com">
+<label>App Description</label>
+<textarea required placeholder="Describe your app"></textarea>
+<label>Contact Email</label>
+<input type="email" required placeholder="your@email.com">
+<button type="submit">Submit for Review</button>
+</form>
+<p id="message"></p>
+<small>All apps are subject to admin review.</small>
+</div>
+</main>
+<script>
+document.getElementById("appForm").addEventListener("submit",function(e){
+e.preventDefault();
+document.getElementById("message").textContent=
+"Demo submitted! Backend setup is required for real publishing.";
+this.reset();
+});
+</script>
+</body>
+</html>
